@@ -1,5 +1,13 @@
 # AERO-X Protocol
 
+<p align="center">
+  <img src="https://tanvirsparklegifts.github.io/assets/aero-x-logo.svg" alt="AERO-X Protocol logo" width="150">
+</p>
+
+<p align="center">
+  <a href="https://tanvirsparklegifts.github.io/">EliteAxis Global portfolio</a> · <a href="https://github.com/tanvirsparklegifts">GitHub profile</a>
+</p>
+
 [![Go CI](https://github.com/tanvirsparklegifts/aero-x-protocol/actions/workflows/go-ci.yml/badge.svg)](https://github.com/tanvirsparklegifts/aero-x-protocol/actions/workflows/go-ci.yml)
 
 **Edge Telemetry & Agent Orchestration Simulation — architecture prototype**
