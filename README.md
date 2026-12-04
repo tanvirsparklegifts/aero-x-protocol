@@ -39,9 +39,9 @@ AERO-X is an exploratory Go simulation of three cooperating software components:
     pkg/swarm/             agent registry and heartbeat handling
     pkg/nexus/             bounded in-memory priority queue
     proto/telemetry.proto  protocol schema draft
-    docs/                  architecture assets
+    docs/                  architecture assets and engineering walkthrough
 
-See docs/architecture.md for the component model and verification roadmap.
+See [docs/architecture.md](docs/architecture.md) for the component model and [docs/ENGINEERING_WALKTHROUGH.md](docs/ENGINEERING_WALKTHROUGH.md) for implementation details, test coverage, trade-offs, limitations, and technical discussion topics.
 
 ## Scope and limitations
 
